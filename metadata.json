@@ -1,0 +1,5 @@
+{
+  "name": "LifeOS PRIME",
+  "description": "A gamified personal governance and implacable audit system for Leonardo.",
+  "requestFramePermissions": ["camera"]
+}
